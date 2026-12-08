@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.KotlovaEA.Sprint6.Task0.V18.Lib/Tyuiu.KotlovaEA.Sprint6.Task0.V18.Lib.csproj" Id="8d003da5-dd01-40e8-b351-1afc0f20c427" />
+    <Project Path="Tyuiu.KotlovaEA.Sprint6.Task0.V18.Test/Tyuiu.KotlovaEA.Sprint6.Task0.V18.Test.csproj" Id="4c1a5af9-4002-477a-9246-a91c0308030a" />
+    <Project Path="Tyuiu.KotlovaEA.Sprint6.Task0.V18/Tyuiu.KotlovaEA.Sprint6.Task0.V18.csproj" Id="20bbea0a-6170-42d8-9a97-015f0db61730" />
+  </Folder>
+</Solution>
