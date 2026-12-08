@@ -20,21 +20,11 @@ namespace Tyuiu.KotlovaEA.Sprint6.Task7.V2.Lib
                 string[] values = lines[i].Split(separators);
                 for (int j = 0; j < cols; j++)
                 {
-
                     string val = values[j].Trim('"', ' ');
-
                     if (val == "") continue;
-
                     matrix[i, j] = Convert.ToInt32(val);
                 }
             }
-            return matrix;
-        }
-
-        public int[,] Calculate(int[,] matrix)
-        {
-            int rows = matrix.GetLength(0);
-            int cols = matrix.GetLength(1);
 
             if (rows > 1)
             {
@@ -46,6 +36,7 @@ namespace Tyuiu.KotlovaEA.Sprint6.Task7.V2.Lib
                     }
                 }
             }
+
             return matrix;
         }
     }
