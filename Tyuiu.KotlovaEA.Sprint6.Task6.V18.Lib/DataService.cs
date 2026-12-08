@@ -12,9 +12,14 @@ namespace Tyuiu.KotlovaEA.Sprint6.Task6.V18.Lib
 
             foreach (string line in lines)
             {
-                if (line.Contains("n") || line.Contains("N"))
+                string[] words = line.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+
+                foreach (string word in words)
                 {
-                    sb.Append(line + " ");
+                    if (word.Contains("n"))
+                    {
+                        sb.Append(word + " ");
+                    }
                 }
             }
 
