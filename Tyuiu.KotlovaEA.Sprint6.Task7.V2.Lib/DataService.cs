@@ -22,7 +22,7 @@ namespace Tyuiu.KotlovaEA.Sprint6.Task7.V2.Lib
                 {
                     string val = values[j].Trim('"', ' ');
                     if (val == "") continue;
-                    matrix[i, j] = Convert.ToInt32(va);
+                    matrix[i, j] = Convert.ToInt32(val);
                 }
             }
 
