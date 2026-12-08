@@ -6,11 +6,9 @@ namespace Tyuiu.KotlovaEA.Sprint6.Task7.V2.Lib
         public int[,] GetMatrix(string path)
         {
             string[] lines = File.ReadAllLines(path);
-
             int rows = lines.Length;
 
             char[] separators = new char[] { ',', ';' };
-
             int cols = lines[0].Split(separators).Length;
 
             int[,] matrix = new int[rows, cols];
